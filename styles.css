@@ -759,3 +759,13 @@ main[id],main section[id]{scroll-margin-top:0}
 
 /* Mobile action layout and readable product previews. */
 .hero-actions a{min-height:44px}.hero-actions a:focus-visible{outline:3px solid #ffd467;outline-offset:4px}.hero-shot{min-width:0}.hero-shot img{max-width:100%;height:auto}.screenshot-rail figure{scroll-snap-align:start}@media(max-width:480px){.hero-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:.65rem}.hero-actions>a{width:100%;box-sizing:border-box;justify-content:center}.hero-stage{min-width:0}.screenshot-rail{scroll-snap-type:x proximity;scroll-padding-inline:1rem}.pup-demo-landscape{min-width:0}}
+
+
+/* Storybook travel postcards, with the original level-map art. */
+.worlds-section .world-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,3vw,2rem)}
+.worlds-section .world-grid figure{display:flex;flex-direction:column;min-width:0;padding:.65rem;background:#fffdf7;border:2px solid #dcbf87;border-radius:22px;box-shadow:0 9px 0 #e8cf9e,0 20px 35px #58391f1a}
+.worlds-section .world-grid figure:nth-child(2){border-color:#96bde3}.worlds-section .world-grid figure:nth-child(3){border-color:#8ec9d9}.worlds-section .world-grid figure:nth-child(4){border-color:#df9fb3}
+.worlds-section .world-grid img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;background:#f1e7d2;border-radius:13px}
+.worlds-section .world-grid figcaption{padding:1rem .6rem .65rem;margin-top:auto;text-align:center;font-size:clamp(1.15rem,2.5vw,1.65rem);font-weight:900;color:#4d3341}
+.map-section figure{padding:.65rem;background:#fffdf7;border:2px solid #dcbf87;border-radius:20px;box-shadow:0 9px 0 #e8cf9e}.map-section figure img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:none}
+@media(max-width:600px){.worlds-section .world-grid{grid-template-columns:minmax(0,1fr)}.worlds-section .world-grid figure{padding:.5rem}.worlds-section .world-grid img{aspect-ratio:auto}}
