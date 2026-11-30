@@ -13,6 +13,8 @@
     <meta name="theme-color" content="#57c9ff">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="assets/mini-demo.css">
+    <script defer src="assets/mini-demo.js"></script>
   </head>
   <body>
     <header class="site-header" aria-label="Primary">
@@ -109,6 +111,19 @@
               <p>Runs are built for cheerful retrying, discovery, and quick family-friendly sessions.</p>
             </article>
           </div>
+        </div>
+      </section>
+
+      <section class="section pup-demo" id="mini-demo" aria-labelledby="mini-demo-title">
+        <div class="pup-demo-copy"><p class="pup-demo-kicker">Try a mini adventure</p><h2 id="mini-demo-title">Little paws, big decisions.</h2><p>Guide a pup through six little challenges. Pick Jump, Bark or Collect to match each cue and finish the trail.</p><p class="pup-demo-note">A turn-based website game inspired by Pup Pup Go, not the native runner. No account or saved progress.</p></div>
+        <div class="pup-demo-stage">
+          <div class="pup-demo-top"><strong data-pup-round>Stop 1 / 6</strong><span data-pup-score>0 / 6 stars</span></div>
+          <div class="pup-demo-landscape"><img src="assets/game/puppy-badge.png" alt="Pup Pup Go puppy artwork" loading="lazy" decoding="async" width="100" height="100"><span class="pup-demo-obstacle" aria-hidden="true">▰</span></div>
+          <progress data-pup-progress value="0" max="6" aria-label="Trail progress"></progress>
+          <h3 data-pup-cue>A log on the trail</h3><p data-pup-hint>Jump over the log.</p>
+          <div class="pup-demo-actions" aria-label="Choose an action"><button type="button" data-pup-action="jump">↑ Jump</button><button type="button" data-pup-action="bark">♪ Bark</button><button type="button" data-pup-action="collect">★ Collect</button></div>
+          <p role="status" aria-live="polite" data-pup-status>Choose your first action.</p><button class="pup-demo-reset" type="button" data-pup-reset>Restart trail</button>
+          <noscript><p>Enable JavaScript to play this optional adventure.</p></noscript>
         </div>
       </section>
 
