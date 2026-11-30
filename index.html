@@ -17,12 +17,14 @@
     <script defer src="assets/mini-demo.js"></script>
   </head>
   <body>
+    <a class="ui-skip-link" href="#top">Skip to content</a>
     <header class="site-header" aria-label="Primary">
       <a class="brand" href="#top" aria-label="Pup Pup Go home">
         <img src="assets/game/app-icon.png" alt="" aria-hidden="true">
         <span>Pup Pup Go</span>
       </a>
-      <nav>
+      <nav aria-label="Explore the game">
+        <a href="#mini-demo">Try it</a>
         <a href="#play">Play</a>
         <a href="#screenshots">Screenshots</a>
         <a href="#worlds">Worlds</a>
@@ -32,7 +34,7 @@
       <a class="nav-store" href="https://apps.apple.com/us/app/pup-pup-go/id6776669744" target="_blank" rel="noopener">App Store</a>
     </header>
 
-    <main id="top">
+    <main id="top" tabindex="-1">
       <section class="hero" aria-labelledby="hero-title">
         <img class="hero-bg" src="assets/worlds/candy-background.png" alt="">
         <div class="hero-copy">
@@ -44,6 +46,7 @@
               <span>Download on the</span>
               <strong>App Store</strong>
             </a>
+            <a class="button secondary demo-hero-link" href="#mini-demo">Try a mini adventure</a>
             <a class="button secondary" href="#screenshots">Explore real levels</a>
           </div>
         </div>
@@ -57,11 +60,11 @@
           </figure>
           <img class="puppy-badge" src="assets/game/puppy-badge.png" alt="Pup Pup Go puppy badge.">
           <div class="run-chip chip-treats">
-            <span>Treats</span>
+            <span>Example treats</span>
             <strong>325</strong>
           </div>
           <div class="run-chip chip-stars">
-            <span>Bonus goal</span>
+            <span>Example goal</span>
             <strong>3 stars</strong>
           </div>
         </div>
