@@ -845,3 +845,24 @@ html.website-nav-measured{scroll-padding-top:var(--website-nav-offset)}
 .demo-next .demo-replay-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.65rem .85rem;margin:.5rem .35rem 0 0;border:1px solid #8a481c;border-radius:8px;background:#fffdf7;color:#412939;font:700 .88rem/1.35 system-ui;cursor:pointer;text-align:center;white-space:normal;overflow-wrap:anywhere;box-sizing:border-box}
 .demo-next .demo-replay-button:focus-visible,.demo-next :is(h3,h4)[tabindex="-1"]:focus-visible{outline:3px solid #8a481c;outline-offset:3px}
 @media(max-width:480px){.demo-next .demo-replay-button{width:100%;margin-right:0}}
+
+
+/* Editorial refinement: cheerful travel-journal highlights and clear typography. */
+.hero .hero-copy{min-width:0}
+.hero .hero-copy h1{line-height:1.05;letter-spacing:-.04em;text-wrap:balance}
+.hero .passport-kicker{line-height:1.35;color:#713982}
+.hero .hero-lede{font-size:clamp(1rem,1.65vw,1.18rem);line-height:1.65;color:#412939;font-weight:650;max-width:52ch}
+.hero .hero-actions{gap:.65rem;margin-top:1.45rem}
+.hero .demo-hero-link{background:#fffaf0;border:2px solid #39205c;color:#39205c}
+.quick-signals{gap:clamp(.75rem,2vw,1.2rem);background:transparent;border:0;padding:clamp(1rem,3vw,2rem) clamp(1rem,5vw,3.5rem)}
+.quick-signals>div{min-width:0;min-height:0;background:#fff3ce;border:2px solid #dcbf87;border-radius:20px;padding:clamp(1rem,2.5vw,1.65rem);box-shadow:0 5px 0 #ebd5a5}
+.quick-signals>div:nth-child(2){background:#e8f7ff;border-color:#91c8e4;box-shadow:0 5px 0 #b8dbe9}
+.quick-signals>div:nth-child(3){background:#fcebf3;border-color:#e4b2c7;box-shadow:0 5px 0 #f0cddb}
+.quick-signals>div>span{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid currentColor;border-radius:50%;color:#795223;font-size:.9rem}
+.quick-signals>div:nth-child(2)>span{color:#245e7b}.quick-signals>div:nth-child(3)>span{color:#913c63}
+.quick-signals strong{font-size:clamp(1.18rem,2.4vw,1.55rem);line-height:1.25;color:#39205c;margin:.8rem 0 .45rem}
+.quick-signals p,.play-notes article p{color:#513f49;font-size:.95rem;line-height:1.6;font-weight:600}
+.play-notes article{border-radius:16px;padding:clamp(1rem,2.5vw,1.5rem);background:#fffdf7;border-color:#dcbf8788}
+main .section-heading h2{line-height:1.1;max-width:24ch;text-wrap:balance}
+main .section-heading>p:not(.eyebrow){line-height:1.65;max-width:65ch}
+@media(max-width:600px){main .section-heading h2{font-size:clamp(1.85rem,8vw,2.8rem)}.hero .hero-lede{font-size:1rem}.quick-signals{padding-inline:1rem}}
