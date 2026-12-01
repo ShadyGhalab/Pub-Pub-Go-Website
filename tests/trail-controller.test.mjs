@@ -1,12 +1,12 @@
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
-const paths=["play/index.html","assets/trail-engine.js","assets/trail-coach.js","assets/puppy-trails.js"];
+const paths=["play/index.html","assets/trail-engine.js","assets/trail-coach.js","assets/trail-missions.js","assets/puppy-trails.js"];
 const source=Object.fromEntries(paths.map(path=>[path,readFileSync(new URL("../"+path,import.meta.url),"utf8")]));
 const html=source[paths[0]],raw=html.match(/<script type="application\/json" id="trail-courses">([\s\S]*?)<\/script>/)[1],courses=JSON.parse(raw);
 async function testController(assert,source,html,raw,courses){
  let count=0;function check(condition,label){assert(condition,label);count++;}
  function fixture(preset,clipboardWorks){
-  const scope={};new Function("globalThis",source["assets/trail-engine.js"])(scope);new Function("globalThis",source["assets/trail-coach.js"])(scope);
+  const scope={};new Function("globalThis",source["assets/trail-engine.js"])(scope);new Function("globalThis",source["assets/trail-coach.js"])(scope);new Function("globalThis",source["assets/trail-missions.js"])(scope);
   let focused=null,copied=null;
   class Node {
    constructor(){this.hidden=false;this.dataset={};this.attributes={};this.handlers={};this.children=[];this.textContent="";this.value="";this.href="";}
@@ -18,7 +18,7 @@ async function testController(assert,source,html,raw,courses){
    focus(){focused=this;}
    click(){return this.handlers.click?.();}
   }
-  const names=["setup","course","start","session","banner","puppy","name","turn","score","shield","progress","board","tip","feedback","restart","exit","result","result-title","final-score","final-stats","log","replay","other","world","coach","coach-status","records","insight","record","share","copy","copy-status"],nodes=Object.fromEntries(names.map(x=>[x,new Node()]));nodes.course.value="park";nodes.session.hidden=true;nodes.result.hidden=true;
+  const names=["setup","course","start","session","banner","puppy","name","turn","score","shield","progress","board","tip","feedback","restart","exit","result","result-title","final-score","final-stats","log","replay","other","world","coach","coach-status","records","insight","record","share","copy","copy-status","daily","daily-title","daily-description","mission","mission-preview","passport","mission-live","mission-name","mission-progress","mission-result","earned"],nodes=Object.fromEntries(names.map(x=>[x,new Node()]));nodes.course.value="park";nodes.session.hidden=true;nodes.result.hidden=true;
   const laneNames=["lane","current","tile-art","tile","lane-state","next-tile"];const rows=Array.from({length:4},()=>{const map=Object.fromEntries(laneNames.map(n=>[n,new Node()]));return {map,querySelector(selector){return map[selector.slice(12,-1)];}};});
   const actions=Object.fromEntries(["run","jump","bark","boost"].map(a=>{const n=new Node();n.dataset.trailAction=a;return [a,n];}));
   const root=new Node();root.hidden=true;root.querySelector=s=>nodes[s.slice(12,-1)];root.querySelectorAll=s=>s==="[data-trail-row]"?rows:Object.values(actions);
@@ -48,6 +48,8 @@ async function testController(assert,source,html,raw,courses){
   n.replay.click();f.actions.run.click();n.restart.click();check(n.turn.textContent==="Turn 1 of "+course.rows.length,course.id+" restart");
   n.exit.click();check(f.focused()===n.course,course.id+" exit focus");
  }
+ for(const course of courses){for(const mission of ["clean","streak","rescue"]){const f=fixture(course.id+"&mission="+mission,true),n=f.nodes;check(n.mission.value===mission,"mission deep link");n.start.click();check(!n["mission-live"].hidden,"mission progress visible");n.coach.click();const e=f.scope.PupTrailEngine,m=f.scope.PupTrailMissions,plan=m.solve(e,course,e.createTrail(course).state(),mission);for(const move of plan.moves){check(n["coach-status"].textContent.includes("Try lane "+(move.lane+1)+" and "+move.action),"mission hint");f.rows[move.lane].map.lane.click();f.actions[move.action].click();}check(n["mission-result"].textContent.includes("Mission completed!"),"mission completion");check(n["mission-result"].dataset.earned==="true","mission badge style");check(n.earned.textContent.includes(m.find(mission).name),"earned badge");check(n.share.href==="./?course="+course.id+"&mission="+mission+"#trail","share mission URL");check(n.log.children.every(li=>/possible finish points lost|Preserved the best attainable score/.test(li.textContent)),"review analysis");n.other.click();check(n.passport.children[2].children.length===6,"passport all courses");check(n.passport.children[1].textContent.includes("Independent 0/18"),"guided isolated");}}
+ const dailyFixture=fixture("park",true);dailyFixture.nodes.daily.click();check(dailyFixture.nodes.mission.value!=="free"&&dailyFixture.focused()===dailyFixture.nodes.mission,"daily mission selection");
  const f=fixture("not-a-course",false),n=f.nodes;check(n.course.value==="park","invalid preset defaults to park");n.start.click();for(let i=0;i<8;i++)f.actions.run.click();await n.copy.click();check(n["copy-status"].textContent.includes("Copy the trail link"),"clipboard denied fallback");
  return count;
 }

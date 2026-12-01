@@ -37,7 +37,7 @@ See `docs/native-website-refresh.md` for source commit, artwork hashes, and manu
 
 ## Publishing and verification
 
-GitHub Pages has an existing managed build-and-deployment integration on `main`. No additional Actions workflow is introduced. Consolidate website changes into a single merge when possible. Verify the Pages run for that merge and the public homepage, `/worlds/`, `/families/`, `/puppies/`, `/practice/`, `/field-guide/`, `/strategy/`, `/play/`, `/release.json`, and `/sitemap.xml`; the homepage and atlas carry the `website-release` marker `trail-expedition-r80`.
+GitHub Pages has an existing managed build-and-deployment integration on `main`. No additional Actions workflow is introduced. Consolidate website changes into a single merge when possible. Verify the Pages run for that merge and the public homepage, `/worlds/`, `/families/`, `/puppies/`, `/practice/`, `/field-guide/`, `/strategy/`, `/play/`, `/release.json`, and `/sitemap.xml`; the homepage and atlas carry the `website-release` marker `trail-missions-r90`.
 
 Run the optional local engine checks with `node tests/practice-engine.test.mjs`. No GitHub Actions workflow is added.
 
@@ -48,3 +48,5 @@ Round 60 adds consistent nine-page navigation, the home discovery hub, compact a
 Run the route-game regression tests locally with `node tests/trail-engine.test.mjs`. The route engine, course data and controls are self-contained; no added CI workflow or browser storage. See `docs/puppy-trails-r70.md`.
 
 Round 80: six courses, optimal route coaching, guided and independent in-page personal bests, clean-finish feedback and shareable course links. Run `node tests/trail-engine.test.mjs` and `node tests/trail-coach.test.mjs` locally; see `docs/trail-expedition-r80.md`.
+
+Round 90: 18 optional browser missions, deterministic UTC daily suggestion, mission-aware coach, visit-only guided/independent achievement passport and per-turn optimal-score review. Run `node tests/trail-missions.test.mjs` and `node tests/trail-controller.test.mjs` locally; see `docs/trail-missions-r90.md`.
