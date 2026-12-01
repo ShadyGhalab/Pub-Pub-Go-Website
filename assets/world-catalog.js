@@ -4,11 +4,11 @@
   if (!filters) return;
   const get = name => filters.querySelector("[data-world-" + name + "]");
   const query = get("query"), access = get("access"), style = get("style");
-  const duration = get("duration"), photos = get("photos"), count = get("count");
+  const duration = get("duration"), photos = get("photos"), special = get("special"), count = get("count");
   const worlds = [...document.querySelectorAll("[data-world]")];
   const chapters = [...document.querySelectorAll("[data-world-chapter]")];
   const empty = document.querySelector("[data-world-empty]");
-  if (![query, access, style, duration, photos, count, empty].every(Boolean)) return;
+  if (![query, access, style, duration, photos, special, count, empty].every(Boolean)) return;
 
   // Only predefined filters are read from the URL; search text is not stored or transmitted.
   const params = new URLSearchParams(location.search);
@@ -19,6 +19,7 @@
   preset(style, params.get("style"));
   preset(duration, params.get("duration"));
   photos.checked = params.get("photos") === "1";
+  special.checked = params.get("special") === "1";
 
   function update() {
     const terms = query.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
@@ -30,6 +31,7 @@
         && (!style.value || world.dataset.style === style.value)
         && (!duration.value || (duration.value === "short" ? seconds <= 120 : seconds > 120))
         && (!photos.checked || world.dataset.photo === "yes")
+        && (!special.checked || world.dataset.special === "yes")
         && terms.every(numeric);
       world.hidden = !match;
       if (match) shown++;
@@ -43,7 +45,7 @@
     count.textContent = shown + " of " + worlds.length + " worlds";
   }
   function clear() {
-    query.value = ""; access.value = ""; style.value = ""; duration.value = ""; photos.checked = false;
+    query.value = ""; access.value = ""; style.value = ""; duration.value = ""; photos.checked = false; special.checked = false;
     update();
     try { history.replaceState(history.state, "", location.pathname + location.hash); } catch {}
   }
@@ -57,7 +59,7 @@
     }
   }
   query.addEventListener("input", update);
-  for (const control of [access, style, duration, photos]) control.addEventListener("change", update);
+  for (const control of [access, style, duration, photos, special]) control.addEventListener("change", update);
   get("clear").addEventListener("click", () => { clear(); query.focus(); });
   window.addEventListener("hashchange", revealHash);
   filters.hidden = false;
