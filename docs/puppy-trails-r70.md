@@ -7,3 +7,5 @@ The native game is unchanged. The new browser game is intentionally simplified a
 - Homepage hero and discovery, primary menu, atlas course links, Challenge Lab, Dog House, family/support/privacy and 404 links. Existing six-stop mini-demo, opt-in records, Challenge Lab and calculators retained.
 - Source commit 82c560cd2a825956ad1478b5692bef4537beb734 is the art/reference baseline, not the source of the authored browser rule values.
 - Local tests: node tests/trail-engine.test.mjs. Dynamic programming verifies achievable score goals. Browser rendering and public-site checks must be verified separately. Managed Pages publishes on merge; no new CI.
+
+Both English and German player guides link to the new route game. Its lane selection cue is announced as a polite status, and the active lane has a text and shape marker. No persistent data added.
