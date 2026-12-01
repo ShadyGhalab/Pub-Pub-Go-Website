@@ -1,8 +1,8 @@
 {
-  "release": "visual-discovery-r60",
+  "release": "puppy-trails-r70",
   "rounds": [
-    51,
-    60
+    61,
+    70
   ],
   "sourceCommit": "82c560cd2a825956ad1478b5692bef4537beb734",
   "requiredPages": [
@@ -14,7 +14,8 @@
     "/families/",
     "/practice/",
     "/field-guide/",
-    "/strategy/"
+    "/strategy/",
+    "/play/"
   ],
   "puppyPortraits": 28,
   "posePreviews": 5,
@@ -28,5 +29,9 @@
   "nativeTextureSheets": 5,
   "textureReferenceCells": 16,
   "atlasComparisonWorlds": 28,
-  "navigationPages": 9
+  "navigationPages": 10,
+  "browserTrails": 3,
+  "browserTrailTurns": 24,
+  "browserTrailLanes": 4,
+  "browserTrailTileTypes": 10
 }
