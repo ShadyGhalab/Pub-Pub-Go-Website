@@ -1,8 +1,8 @@
 {
-  "release": "puppy-collection-r30",
+  "release": "world-challenge-lab-r40",
   "rounds": [
-    21,
-    30
+    31,
+    40
   ],
   "sourceCommit": "82c560cd2a825956ad1478b5692bef4537beb734",
   "requiredPages": [
@@ -11,9 +11,12 @@
     "/puppies/",
     "/puppy-running-guide/",
     "/de/puppy-running-guide/",
-    "/families/"
+    "/families/",
+    "/practice/"
   ],
   "puppyPortraits": 28,
   "posePreviews": 5,
-  "sourceArtworkFiles": 32
+  "sourceArtworkFiles": 32,
+  "practiceCourses": 4,
+  "practiceSituations": 14
 }
