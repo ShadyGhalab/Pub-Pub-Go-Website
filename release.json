@@ -1,8 +1,8 @@
 {
-  "release": "world-challenge-lab-r40",
+  "release": "field-guide-r50",
   "rounds": [
-    31,
-    40
+    41,
+    50
   ],
   "sourceCommit": "82c560cd2a825956ad1478b5692bef4537beb734",
   "requiredPages": [
@@ -12,11 +12,17 @@
     "/puppy-running-guide/",
     "/de/puppy-running-guide/",
     "/families/",
-    "/practice/"
+    "/practice/",
+    "/field-guide/",
+    "/strategy/"
   ],
   "puppyPortraits": 28,
   "posePreviews": 5,
   "sourceArtworkFiles": 32,
   "practiceCourses": 4,
-  "practiceSituations": 14
+  "practiceSituations": 14,
+  "objectTypes": 23,
+  "objectRoles": 7,
+  "objectArtExamples": 5,
+  "strategyTools": 4
 }
