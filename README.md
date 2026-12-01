@@ -16,7 +16,7 @@ App Store: https://apps.apple.com/us/app/pup-pup-go-dog-adventure/id6776669744
 - `practice/index.html` — World Challenge Lab: four courses and 14 untimed situations, with JavaScript-free answers
 - `field-guide/index.html` — all 23 native object types and seven roles, with source-verified Sunny Park art examples
 - `strategy/index.html` — four local calculation tools and 28 world star-threshold references
-- `play/index.html` — three playable four-lane browser trails, eight turns each
+- `play/index.html` — six playable four-lane browser trails (eight or ten turns each), optional route coach and visit-only scores
 - `404.html` — helpful missing-page navigation
 
 ## Local Preview
@@ -37,7 +37,7 @@ See `docs/native-website-refresh.md` for source commit, artwork hashes, and manu
 
 ## Publishing and verification
 
-GitHub Pages has an existing managed build-and-deployment integration on `main`. No additional Actions workflow is introduced. Consolidate website changes into a single merge when possible. Verify the Pages run for that merge and the public homepage, `/worlds/`, `/families/`, `/puppies/`, `/practice/`, `/field-guide/`, `/strategy/`, `/play/`, `/release.json`, and `/sitemap.xml`; the homepage and atlas carry the `website-release` marker `puppy-trails-r70`.
+GitHub Pages has an existing managed build-and-deployment integration on `main`. No additional Actions workflow is introduced. Consolidate website changes into a single merge when possible. Verify the Pages run for that merge and the public homepage, `/worlds/`, `/families/`, `/puppies/`, `/practice/`, `/field-guide/`, `/strategy/`, `/play/`, `/release.json`, and `/sitemap.xml`; the homepage and atlas carry the `website-release` marker `trail-expedition-r80`.
 
 Run the optional local engine checks with `node tests/practice-engine.test.mjs`. No GitHub Actions workflow is added.
 
@@ -46,3 +46,5 @@ Run the strategy formula checks locally with `node tests/strategy-rules.test.mjs
 Round 60 adds consistent nine-page navigation, the home discovery hub, compact atlas layout and two-world comparison, and native texture references in the Field Guide. See `docs/visual-discovery-r60.md`.
 
 Run the route-game regression tests locally with `node tests/trail-engine.test.mjs`. The route engine, course data and controls are self-contained; no added CI workflow or browser storage. See `docs/puppy-trails-r70.md`.
+
+Round 80: six courses, optimal route coaching, guided and independent in-page personal bests, clean-finish feedback and shareable course links. Run `node tests/trail-engine.test.mjs` and `node tests/trail-coach.test.mjs` locally; see `docs/trail-expedition-r80.md`.
