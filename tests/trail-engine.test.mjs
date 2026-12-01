@@ -4,10 +4,10 @@ import "../assets/trail-engine.js";
 const html=readFileSync(new URL("../play/index.html",import.meta.url),"utf8");
 const courses=JSON.parse(html.match(/<script type="application\/json" id="trail-courses">([\s\S]*?)<\/script>/)[1]);
 const e=globalThis.PupTrailEngine;
-assert.equal(courses.length,3);
+assert.equal(courses.length,6);
 assert.equal(Object.keys(e.tiles).length,10);
 for(const c of courses){
- assert.equal(c.rows.length,8);
+ assert.ok([8,10].includes(c.rows.length));
  assert.ok(e.bestPossible(c)>=c.goal);
  const game=e.createTrail(c);
  assert.equal(game.state().lane,1);
