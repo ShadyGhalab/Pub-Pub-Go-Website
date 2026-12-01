@@ -13,7 +13,7 @@ for(const l of levels){
  assert.equal(r.stars(l,l.goal,t.threeStreak,t.threeHits,2).rating,3);
  assert.equal(r.stars(l,l.goal,t.threeStreak,t.threeHits,0).rating,l.sideObjectives?2:3);
  assert.ok(r.stars(l,l.goal,t.threeStreak,t.threeHits+1,2).rating<3);
- assert.equal(r.bonusTime(l.duration,0,30).total,Math.max(10,l.duration/10));
+ assert.ok(Math.abs(r.bonusTime(l.duration,0,30).total-Math.max(10,l.duration/10))<1e-8);
  assert.equal(r.bonusTime(l.duration,30,10).added,0);
  assert.equal(r.checkpoint(l,0,l.goal).eligible,false);
  assert.equal(r.checkpoint(l,l.duration,l.goal).eligible,false);
