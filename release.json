@@ -1,0 +1,19 @@
+{
+  "release": "puppy-collection-r30",
+  "rounds": [
+    21,
+    30
+  ],
+  "sourceCommit": "82c560cd2a825956ad1478b5692bef4537beb734",
+  "requiredPages": [
+    "/",
+    "/worlds/",
+    "/puppies/",
+    "/puppy-running-guide/",
+    "/de/puppy-running-guide/",
+    "/families/"
+  ],
+  "puppyPortraits": 28,
+  "posePreviews": 5,
+  "sourceArtworkFiles": 32
+}

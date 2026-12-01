@@ -1,0 +1,296 @@
+{
+  "sourceRepository": "ShadyGhalab/Pub-Pub-Go-iOS",
+  "sourceCommit": "82c560cd2a825956ad1478b5692bef4537beb734",
+  "sourceRoster": "Bone Parade/PuppyRoster.json",
+  "description": "Original native gameplay-review rollout stills, not raw gameplay screenshots or live motion.",
+  "images": [
+    {
+      "level": 1,
+      "character": "sunnyPark",
+      "pose": "happy",
+      "source": "Art/SunnyPuppy/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-01-happy.png",
+      "sha": "70ff387a8b9ac47094be22592415e25d32b33a4b",
+      "bytes": 48899
+    },
+    {
+      "level": 1,
+      "character": "sunnyPark",
+      "pose": "run",
+      "source": "Art/SunnyPuppy/GameplayReview/Rollout/run.png",
+      "destination": "assets/puppies/world-01-run.png",
+      "sha": "56573604d4e64e0468f2a3eb53571c8424511c5a",
+      "bytes": 48579
+    },
+    {
+      "level": 1,
+      "character": "sunnyPark",
+      "pose": "bark",
+      "source": "Art/SunnyPuppy/GameplayReview/Rollout/bark.png",
+      "destination": "assets/puppies/world-01-bark.png",
+      "sha": "706a2c7f99de6d92cf1ef5f0916ff9240496ddb2",
+      "bytes": 49530
+    },
+    {
+      "level": 1,
+      "character": "sunnyPark",
+      "pose": "worried",
+      "source": "Art/SunnyPuppy/GameplayReview/Rollout/worried.png",
+      "destination": "assets/puppies/world-01-worried.png",
+      "sha": "cc57ca58bcf698b23a0091541f11a60a2593d642",
+      "bytes": 49839
+    },
+    {
+      "level": 1,
+      "character": "sunnyPark",
+      "pose": "celebrate",
+      "source": "Art/SunnyPuppy/GameplayReview/Rollout/celebrate.png",
+      "destination": "assets/puppies/world-01-celebrate.png",
+      "sha": "736842edb1b21958ebb9281198fd3f236f6ccd28",
+      "bytes": 51276
+    },
+    {
+      "level": 2,
+      "character": "beachBoardwalk",
+      "pose": "happy",
+      "source": "Art/BeachPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-02-happy.png",
+      "sha": "7415d69492ad6bb350c935d7a1f38f4d483306aa",
+      "bytes": 56310
+    },
+    {
+      "level": 3,
+      "character": "picnicBridge",
+      "pose": "happy",
+      "source": "Art/PicnicPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-03-happy.png",
+      "sha": "1548f3aa587ce21813f33a7cdee462b35aa521b5",
+      "bytes": 57994
+    },
+    {
+      "level": 4,
+      "character": "cloudCarnival",
+      "pose": "happy",
+      "source": "Art/CloudPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-04-happy.png",
+      "sha": "368376eee1fbc1b1d55848e48e77216f028ea5b8",
+      "bytes": 61797
+    },
+    {
+      "level": 5,
+      "character": "candyFactory",
+      "pose": "happy",
+      "source": "Art/CandyPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-05-happy.png",
+      "sha": "0280fee49f4a9b940724d3ab2ec3273c19ee30a3",
+      "bytes": 60442
+    },
+    {
+      "level": 6,
+      "character": "crystalSnow",
+      "pose": "happy",
+      "source": "Art/SnowPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-06-happy.png",
+      "sha": "8bbbe46d5bb58abf23768593777a381a687e87a3",
+      "bytes": 64532
+    },
+    {
+      "level": 7,
+      "character": "rocketWorkshop",
+      "pose": "happy",
+      "source": "Art/RocketPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-07-happy.png",
+      "sha": "08cd92ec96a0b237b0c60bc55ba94db912aa7ace",
+      "bytes": 60594
+    },
+    {
+      "level": 8,
+      "character": "lighthouseLeap",
+      "pose": "happy",
+      "source": "Art/LighthousePuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-08-happy.png",
+      "sha": "3b842f9abe55c195febf2394af59916fa0c17382",
+      "bytes": 57371
+    },
+    {
+      "level": 9,
+      "character": "cloudFerry",
+      "pose": "happy",
+      "source": "Art/FerryPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-09-happy.png",
+      "sha": "0cf510d0614220cc433f088f51af093429330ab9",
+      "bytes": 62388
+    },
+    {
+      "level": 10,
+      "character": "festivalGate",
+      "pose": "happy",
+      "source": "Art/FestivalPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-10-happy.png",
+      "sha": "8b3819bc9495460962f96314631857f205224a7c",
+      "bytes": 62387
+    },
+    {
+      "level": 11,
+      "character": "carnivalClimb",
+      "pose": "happy",
+      "source": "Art/CarnivalPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-11-happy.png",
+      "sha": "182d64c29a97ab731673e87aa2da5edd78379759",
+      "bytes": 55304
+    },
+    {
+      "level": 12,
+      "character": "dreamPillow",
+      "pose": "happy",
+      "source": "Art/DreamPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-12-happy.png",
+      "sha": "feaeeacc1e36e261af770cf98560f23cc6ab64cf",
+      "bytes": 62887
+    },
+    {
+      "level": 13,
+      "character": "lanternValley",
+      "pose": "happy",
+      "source": "Art/ValleyPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-13-happy.png",
+      "sha": "f16ee1c5d0ea1f47754ef5674d970e87e8cbabc8",
+      "bytes": 62224
+    },
+    {
+      "level": 14,
+      "character": "puppyPier",
+      "pose": "happy",
+      "source": "Art/PierPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-14-happy.png",
+      "sha": "64cd5de53af19ce6fc6345384560b781474bfe43",
+      "bytes": 61083
+    },
+    {
+      "level": 15,
+      "character": "coralRush",
+      "pose": "happy",
+      "source": "Art/CoralPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-15-happy.png",
+      "sha": "050c0e82d2ff7f13794f72ad4f08dae39cf1f043",
+      "bytes": 61813
+    },
+    {
+      "level": 16,
+      "character": "kiteHill",
+      "pose": "happy",
+      "source": "Art/KitePuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-16-happy.png",
+      "sha": "668cef112c3341a0752b5dd5273cd47e84215ba9",
+      "bytes": 59193
+    },
+    {
+      "level": 17,
+      "character": "moonlitPark",
+      "pose": "happy",
+      "source": "Art/MoonPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-17-happy.png",
+      "sha": "0c77a95f6ca44481a97ebd657cf67184ff3e357c",
+      "bytes": 57234
+    },
+    {
+      "level": 18,
+      "character": "surfTunnel",
+      "pose": "happy",
+      "source": "Art/SurfPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-18-happy.png",
+      "sha": "f0de5ef151f99b116f28abdc78005cec9c48ba93",
+      "bytes": 55222
+    },
+    {
+      "level": 19,
+      "character": "summitParade",
+      "pose": "happy",
+      "source": "Art/SummitPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-19-happy.png",
+      "sha": "9dc41111f66d87ccca3cc1343dc4930c5477cb9a",
+      "bytes": 62054
+    },
+    {
+      "level": 20,
+      "character": "grandBoneParade",
+      "pose": "happy",
+      "source": "Art/GrandPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-20-happy.png",
+      "sha": "48255896ccaab7663e32faa62e89b2be7bc79fab",
+      "bytes": 64093
+    },
+    {
+      "level": 21,
+      "character": "orbitalPupRun",
+      "pose": "happy",
+      "source": "Art/OrbitalPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-21-happy.png",
+      "sha": "7e73d0fa7530925bcad5dbb537a9936b3aebf0a0",
+      "bytes": 59949
+    },
+    {
+      "level": 22,
+      "character": "pharaohPyramidDash",
+      "pose": "happy",
+      "source": "Art/PharaohPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-22-happy.png",
+      "sha": "176589b374e6b50922613e8ea26445a222782c2f",
+      "bytes": 64682
+    },
+    {
+      "level": 23,
+      "character": "fiestaPlazaRun",
+      "pose": "happy",
+      "source": "Art/FiestaPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-23-happy.png",
+      "sha": "4e3affd54f53e96436992861c648003518e4bcf3",
+      "bytes": 66623
+    },
+    {
+      "level": 24,
+      "character": "amazonRiverRush",
+      "pose": "happy",
+      "source": "Art/AmazonPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-24-happy.png",
+      "sha": "8f6e0fc0c35f20c44dc9d448976e2be573aaf3c0",
+      "bytes": 61467
+    },
+    {
+      "level": 25,
+      "character": "sakuraShrineRun",
+      "pose": "happy",
+      "source": "Art/SakuraPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-25-happy.png",
+      "sha": "aef2965764b29bf0339fff7eb10ece5cdbce472e",
+      "bytes": 61884
+    },
+    {
+      "level": 26,
+      "character": "hauntedGraveyardRun",
+      "pose": "happy",
+      "source": "Art/HauntedPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-26-happy.png",
+      "sha": "b33c477a587e5ad12e86f540a79f190b935570fb",
+      "bytes": 60775
+    },
+    {
+      "level": 27,
+      "character": "fruitOrchardRush",
+      "pose": "happy",
+      "source": "Art/OrchardPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-27-happy.png",
+      "sha": "8538db8afab8f46db7b1f9cb81fb28d5bffc434e",
+      "bytes": 62981
+    },
+    {
+      "level": 28,
+      "character": "streetFootballRush",
+      "pose": "happy",
+      "source": "Art/FootballPuppyMaster/GameplayReview/Rollout/happy.png",
+      "destination": "assets/puppies/world-28-happy.png",
+      "sha": "d1d260376a7219cfcf1600bd935f3e4730b81e84",
+      "bytes": 66126
+    }
+  ]
+}
