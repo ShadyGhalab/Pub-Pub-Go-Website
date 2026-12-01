@@ -1,0 +1,47 @@
+{
+  "sourceRepository": "ShadyGhalab/Pub-Pub-Go-iOS",
+  "sourceCommit": "82c560cd2a825956ad1478b5692bef4537beb734",
+  "description": "Five byte-identical Sunny Park object artwork examples; three newly imported, two previously imported.",
+  "images": [
+    {
+      "id": "bone",
+      "source": "Bone Parade/Assets.xcassets/sunny_master_bone.imageset/sunny_master_bone.png",
+      "destination": "assets/game/web-demo/bone.png",
+      "sha": "a0286e66b1804afb00879e1a29e418b96a4623cf",
+      "bytes": 161720,
+      "role": "commonReward"
+    },
+    {
+      "id": "goldenBone",
+      "source": "Bone Parade/Assets.xcassets/sunny_master_goldenBone.imageset/sunny_master_goldenBone.png",
+      "destination": "assets/game/web-demo/golden-bone.png",
+      "sha": "24c0068daf82219ab2ed77df1aa1734a19a9b2cb",
+      "bytes": 171786,
+      "role": "premiumReward"
+    },
+    {
+      "id": "sprinkler",
+      "source": "Bone Parade/Assets.xcassets/sunny_master_sprinkler.imageset/sunny_master_sprinkler.png",
+      "destination": "assets/objects/sprinkler.png",
+      "sha": "18e3e03db77fc2f2743354792ca48382a2326980",
+      "bytes": 274282,
+      "role": "hazard"
+    },
+    {
+      "id": "cone",
+      "source": "Bone Parade/Assets.xcassets/sunny_master_cone.imageset/sunny_master_cone.png",
+      "destination": "assets/objects/cone.png",
+      "sha": "b7e1ee30847bf3570c06ee8fadd221345a6104b1",
+      "bytes": 275553,
+      "role": "hazard"
+    },
+    {
+      "id": "toyBall",
+      "source": "Bone Parade/Assets.xcassets/sunny_master_toyBall.imageset/sunny_master_toyBall.png",
+      "destination": "assets/objects/toyBall.png",
+      "sha": "54fc226555b4847b6a8ad333f36ea434e35fef15",
+      "bytes": 341518,
+      "role": "hazard"
+    }
+  ]
+}
