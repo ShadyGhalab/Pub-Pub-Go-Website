@@ -11,6 +11,7 @@ App Store: https://apps.apple.com/us/app/pup-pup-go-dog-adventure/id6776669744
 - `support.html`
 - `worlds/index.html` — all 28 levels with native course lengths, score targets and filters
 - `families/index.html` — family guide based on the public App Store listing
+- `puppies/index.html` — 28-character Dog House showcase, five Sunny Park pose previews and local bond estimate
 - `puppy-running-guide/index.html` and `de/puppy-running-guide/index.html`
 
 ## Local Preview
@@ -31,4 +32,4 @@ See `docs/native-website-refresh.md` for source commit, artwork hashes, and manu
 
 ## Publishing and verification
 
-GitHub Pages has an existing managed build-and-deployment integration on `main`. No additional Actions workflow is introduced. Consolidate website changes into a single merge when possible. Verify the Pages run for that merge and the public homepage, `/worlds/`, `/families/`, and `/sitemap.xml`; the homepage and atlas carry the `website-release` marker `adventure-atlas-r20`.
+GitHub Pages has an existing managed build-and-deployment integration on `main`. No additional Actions workflow is introduced. Consolidate website changes into a single merge when possible. Verify the Pages run for that merge and the public homepage, `/worlds/`, `/families/`, `/puppies/`, `/release.json`, and `/sitemap.xml`; the homepage and atlas carry the `website-release` marker `puppy-collection-r30`.
