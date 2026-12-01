@@ -1,8 +1,8 @@
 {
-  "release": "trail-expedition-r80",
+  "release": "trail-missions-r90",
   "rounds": [
-    71,
-    80
+    81,
+    90
   ],
   "sourceCommit": "82c560cd2a825956ad1478b5692bef4537beb734",
   "requiredPages": [
@@ -35,5 +35,8 @@
   "browserTrailLanes": 4,
   "browserTrailTileTypes": 10,
   "browserTrailCoach": true,
-  "browserTrailRecords": "visit-only"
+  "browserTrailRecords": "visit-only",
+  "browserTrailMissions": 18,
+  "browserTrailDailyRotationDays": 18,
+  "browserTrailPassport": "visit-only"
 }
