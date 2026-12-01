@@ -1,7 +1,7 @@
 {
   "sourceRepository": "ShadyGhalab/Pub-Pub-Go-iOS",
   "sourceCommit": "82c560cd2a825956ad1478b5692bef4537beb734",
-  "description": "Five byte-identical Sunny Park object artwork examples; three newly imported, two previously imported.",
+  "description": "Five individual Sunny Park art examples and five byte-identical native texture sheets; nine object cards have original artwork, with sixteen additional texture reference cells.",
   "images": [
     {
       "id": "bone",
@@ -42,6 +42,190 @@
       "sha": "54fc226555b4847b6a8ad333f36ea434e35fef15",
       "bytes": 341518,
       "role": "hazard"
+    }
+  ],
+  "sheets": [
+    {
+      "id": "object",
+      "source": "Bone Parade/Assets.xcassets/object_sheet.imageset/object_sheet.png",
+      "destination": "assets/objects/sheets/object_sheet.png",
+      "sha": "351a7d269953396bac7c5665768014916b32c2c3",
+      "bytes": 613378,
+      "width": 1254,
+      "height": 1254,
+      "columns": 2,
+      "rows": 2,
+      "inset": 0.035
+    },
+    {
+      "id": "magnet",
+      "source": "Bone Parade/Assets.xcassets/BonusMagnetSheet.imageset/bonus-magnet-sheet.png",
+      "destination": "assets/objects/sheets/bonus-magnet-sheet.png",
+      "sha": "d867016249734ab0344de77335aa05f5cf12e94b",
+      "bytes": 861576,
+      "width": 1850,
+      "height": 850,
+      "columns": 4,
+      "rows": 1,
+      "inset": 0.035
+    },
+    {
+      "id": "super",
+      "source": "Bone Parade/Assets.xcassets/BonusGoldenBoneSheet.imageset/bonus-golden-bone-sheet.png",
+      "destination": "assets/objects/sheets/bonus-golden-bone-sheet.png",
+      "sha": "9d3e0624a5b225ba5da46b74c677ed0e3c252c60",
+      "bytes": 776826,
+      "width": 2172,
+      "height": 724,
+      "columns": 4,
+      "rows": 1,
+      "inset": 0.035
+    },
+    {
+      "id": "effect",
+      "source": "Bone Parade/Assets.xcassets/effect_sheet.imageset/effect_sheet.png",
+      "destination": "assets/objects/sheets/effect_sheet.png",
+      "sha": "7a681c1919bd00e5784908b9917ec4cd39e5e16a",
+      "bytes": 698466,
+      "width": 1254,
+      "height": 1254,
+      "columns": 2,
+      "rows": 2,
+      "inset": 0.035
+    },
+    {
+      "id": "weather",
+      "source": "Bone Parade/Assets.xcassets/WeatherSheet.imageset/weather-sheet.png",
+      "destination": "assets/objects/sheets/weather-sheet.png",
+      "sha": "1b1305e0fc66ec7afd38c6372c4472365a2adf4e",
+      "bytes": 457099,
+      "width": 1774,
+      "height": 887,
+      "columns": 4,
+      "rows": 1,
+      "inset": 0.035
+    }
+  ],
+  "objectTextureCells": [
+    {
+      "id": "puddle",
+      "sheet": "object",
+      "column": 1,
+      "rowFromTop": 0,
+      "label": "Native puddle texture"
+    },
+    {
+      "id": "balloon",
+      "sheet": "object",
+      "column": 0,
+      "rowFromTop": 1,
+      "label": "Native balloon texture"
+    },
+    {
+      "id": "magnet",
+      "sheet": "magnet",
+      "column": 0,
+      "rowFromTop": 0,
+      "label": "Native magnet animation frame"
+    },
+    {
+      "id": "superBone",
+      "sheet": "super",
+      "column": 0,
+      "rowFromTop": 0,
+      "label": "Native Super Bone animation frame"
+    }
+  ],
+  "referenceCells": [
+    {
+      "sheet": "effect",
+      "column": 0,
+      "rowFromTop": 0,
+      "label": "Bark button"
+    },
+    {
+      "sheet": "effect",
+      "column": 1,
+      "rowFromTop": 0,
+      "label": "Bark wave"
+    },
+    {
+      "sheet": "effect",
+      "column": 0,
+      "rowFromTop": 1,
+      "label": "Sparkle"
+    },
+    {
+      "sheet": "effect",
+      "column": 1,
+      "rowFromTop": 1,
+      "label": "Splash"
+    },
+    {
+      "sheet": "weather",
+      "column": 0,
+      "rowFromTop": 0,
+      "label": "Cloud"
+    },
+    {
+      "sheet": "weather",
+      "column": 1,
+      "rowFromTop": 0,
+      "label": "Sun rays"
+    },
+    {
+      "sheet": "weather",
+      "column": 2,
+      "rowFromTop": 0,
+      "label": "Raindrops"
+    },
+    {
+      "sheet": "weather",
+      "column": 3,
+      "rowFromTop": 0,
+      "label": "Wind"
+    }
+  ],
+  "animationCells": [
+    {
+      "sheet": "magnet",
+      "column": 0,
+      "rowFromTop": 0
+    },
+    {
+      "sheet": "magnet",
+      "column": 1,
+      "rowFromTop": 0
+    },
+    {
+      "sheet": "magnet",
+      "column": 2,
+      "rowFromTop": 0
+    },
+    {
+      "sheet": "magnet",
+      "column": 3,
+      "rowFromTop": 0
+    },
+    {
+      "sheet": "super",
+      "column": 0,
+      "rowFromTop": 0
+    },
+    {
+      "sheet": "super",
+      "column": 1,
+      "rowFromTop": 0
+    },
+    {
+      "sheet": "super",
+      "column": 2,
+      "rowFromTop": 0
+    },
+    {
+      "sheet": "super",
+      "column": 3,
+      "rowFromTop": 0
     }
   ]
 }

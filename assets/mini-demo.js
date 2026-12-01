@@ -293,7 +293,8 @@ render('Choose your first action.');})();
     toggle.hidden=!narrow;
     menu.hidden=narrow&&!expanded;
     toggle.setAttribute('aria-expanded',String(expanded));
-    toggle.textContent=expanded?'Close navigation':'Explore menu';
+    toggle.textContent=expanded?'Close':'Menu';
+    toggle.setAttribute('aria-label',expanded?'Close navigation':'Open navigation');
     header.classList.toggle('website-menu-open',expanded);
     measure();
   }

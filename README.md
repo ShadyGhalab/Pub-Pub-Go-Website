@@ -36,8 +36,10 @@ See `docs/native-website-refresh.md` for source commit, artwork hashes, and manu
 
 ## Publishing and verification
 
-GitHub Pages has an existing managed build-and-deployment integration on `main`. No additional Actions workflow is introduced. Consolidate website changes into a single merge when possible. Verify the Pages run for that merge and the public homepage, `/worlds/`, `/families/`, `/puppies/`, `/practice/`, `/field-guide/`, `/strategy/`, `/release.json`, and `/sitemap.xml`; the homepage and atlas carry the `website-release` marker `field-guide-r50`.
+GitHub Pages has an existing managed build-and-deployment integration on `main`. No additional Actions workflow is introduced. Consolidate website changes into a single merge when possible. Verify the Pages run for that merge and the public homepage, `/worlds/`, `/families/`, `/puppies/`, `/practice/`, `/field-guide/`, `/strategy/`, `/release.json`, and `/sitemap.xml`; the homepage and atlas carry the `website-release` marker `visual-discovery-r60`.
 
 Run the optional local engine checks with `node tests/practice-engine.test.mjs`. No GitHub Actions workflow is added.
 
 Run the strategy formula checks locally with `node tests/strategy-rules.test.mjs`. No additional CI workflow is added.
+
+Round 60 adds consistent nine-page navigation, the home discovery hub, compact atlas layout and two-world comparison, and native texture references in the Field Guide. See `docs/visual-discovery-r60.md`.
