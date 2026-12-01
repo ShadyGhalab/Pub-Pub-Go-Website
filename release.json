@@ -1,8 +1,8 @@
 {
-  "release": "field-guide-r50",
+  "release": "visual-discovery-r60",
   "rounds": [
-    41,
-    50
+    51,
+    60
   ],
   "sourceCommit": "82c560cd2a825956ad1478b5692bef4537beb734",
   "requiredPages": [
@@ -23,6 +23,10 @@
   "practiceSituations": 14,
   "objectTypes": 23,
   "objectRoles": 7,
-  "objectArtExamples": 5,
-  "strategyTools": 4
+  "objectArtExamples": 9,
+  "strategyTools": 4,
+  "nativeTextureSheets": 5,
+  "textureReferenceCells": 16,
+  "atlasComparisonWorlds": 28,
+  "navigationPages": 9
 }
