@@ -22,3 +22,10 @@ Existing level captures remain on the website, with corrected level numbers and 
 2. Open /worlds/ and try search, access and style filters, reset, empty results and keyboard navigation. Disable JS and verify all 28 cards still render.
 3. Check /worlds/#world-01 and /worlds/#world-28, and verify support links and sitemap.
 4. No automatic CI or deployment workflow changes; use existing hosting configuration after review.
+
+## Rounds 11–20
+- Native `GameLevel.swift` course durations and finish-score goals mapped to all 28 cards; reference values distinguished from installed builds.
+- Added numeric world search, short-title aliases, preset filters, course-duration and screenshot filters, stable deep links, and clearly labeled existing world backgrounds.
+- The existing gallery dialog now includes both raw captures and storefront artwork; its captions distinguish them. Original image links remain usable without JavaScript.
+- Family guide and support navigation use the public App Store version 1.12 listing (checked 2026-12-01), with grown-up purchase checks, sharing eligibility, supported devices, languages, and accessibility caveats. No new storage or external scripts.
+- No new CI workflows. The website is published by managed GitHub Pages when main changes. The iPad storefront asset transfer returned no image content, so iPad artwork was not added.

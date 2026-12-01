@@ -154,7 +154,7 @@ render('Choose your first action.');})();
 /* Accessible screenshot viewer; original links remain the fallback. */
 (() => {
   'use strict';
-  const dialog=document.getElementById("shot-viewer"),links=[...document.querySelectorAll(".passport-gallery a")],defaultDescription="App screenshot";
+  const dialog=document.getElementById("shot-viewer"),links=[...document.querySelectorAll(".passport-gallery figure > a, .native-store-grid figure > a")],defaultDescription="App screenshot";
   if(!dialog||typeof dialog.showModal!=='function'||!links.length)return;
   const get=n=>dialog.querySelector('[data-shot-'+n+']');
   const image=get('image'),caption=get('caption'),count=get('count'),previous=get('prev'),next=get('next'),close=get('close'),original=get('original');
@@ -221,7 +221,7 @@ render('Choose your first action.');})();
     index=target;
     setEnlarged(false);picker.value=String(index);zoom.setAttribute('aria-disabled','true');
     const link=frames[index],thumb=link.querySelector('img');
-    description=thumb?.alt||link.getAttribute('aria-label')||defaultDescription;
+    description=(link.closest(".native-store-grid")?"Storefront artwork · ":"Gameplay capture · ")+(thumb?.alt||link.getAttribute('aria-label')||defaultDescription);
     image.alt=description;
     caption.textContent=description;
     count.textContent=(index+1)+' / '+frames.length;
